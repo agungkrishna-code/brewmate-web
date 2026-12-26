@@ -39,7 +39,7 @@
 @media (min-width: 768px) and (hover: hover) { .item:not([aria-current]):hover { color: var(--text); } .item:not([aria-current]):hover .marker::before { opacity: 0.1; transform: none; } }
 
 @media (min-width: 1100px) {
-  .brand { display: block; padding-inline: 28px; font: 700 21px/28px var(--font-label); letter-spacing: -0.4px; }
+  .brand { display: flex; align-items: center; gap: 10px; padding-inline: 28px; font: 700 21px/28px var(--font-label); letter-spacing: -0.4px; }
   .group { padding-inline: var(--space-md); }
   .moreTitle { display: block; padding: 0 var(--space-lg) var(--space-xs); }
   .item { flex-direction: row; justify-content: flex-start; gap: var(--space-md); min-height: 46px; padding-inline: var(--space-lg); font-size: 15px; line-height: 21px; text-align: left; transition: background-color var(--press) ease-out; }

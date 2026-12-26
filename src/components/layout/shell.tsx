@@ -35,7 +35,10 @@ export function Shell() {
         {t.nav.skip}
       </a>
       <nav aria-label={t.nav.main} className={s.nav}>
-        <span className={s.brand}>Brewmate</span>
+        <span className={s.brand}>
+          <img src="/favicon.svg" width={32} height={32} alt="" />
+          Brewmate
+        </span>
         <div className={s.group}>
           <NavLinks items={MAIN_NAV} pathname={pathname} />
         </div>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="227.4 222.4 585.1 585.1">
+<clipPath id="cup"><path d="M264 338H656V600A92 92 0 0 1 564 692H356A92 92 0 0 1 264 600Z"/></clipPath>
+<rect x="227.4" y="222.4" width="585.1" height="585.1" rx="128.7" fill="#16181A"/>
+<path d="M646 412H694A74 74 0 0 1 694 560H646" fill="none" stroke="#8DB255" stroke-width="48"/>
+<g clip-path="url(#cup)"><rect x="264" y="338" width="84.5" height="368" rx="14" fill="#FFF" fill-opacity="0.24"/><rect x="264" y="596.4" width="84.5" height="109.6" rx="14" fill="#F08A7E"/><rect x="366.5" y="338" width="84.5" height="368" rx="14" fill="#FFF" fill-opacity="0.24"/><rect x="366.5" y="507.9" width="84.5" height="198.1" rx="14" fill="#F2A93B"/><rect x="469" y="338" width="84.5" height="368" rx="14" fill="#FFF" fill-opacity="0.24"/><rect x="469" y="415.9" width="84.5" height="290.1" rx="14" fill="#E9D24A"/><rect x="571.5" y="338" width="84.5" height="368" rx="14" fill="#8DB255"/></g>
+</svg>

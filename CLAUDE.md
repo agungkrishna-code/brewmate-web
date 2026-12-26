@@ -18,6 +18,7 @@ npm run lint
 npm test                             # all logic tests (node:test through tsx)
 npx tsx --test --test-name-pattern="timeline" tests/logic.test.ts   # a single test
 python scripts/verify-schema.py      # schema, queries and cascades against real SQLite
+node scripts/generate-icons.js       # redraws the logo files; brewmate's generate-assets.js draws the same mark
 npm run build                        # into dist/
 npm run preview                      # the build, with the service worker
 ```
