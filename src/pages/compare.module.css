@@ -1,0 +1,12 @@
+.slot { display: flex; flex-direction: column; min-width: 0; min-height: 118px; height: 100%; padding: var(--space-lg); border-radius: var(--radius-md); background: var(--label-bg); color: var(--label-text); transition: transform var(--press) ease-out; }
+.slot:active { transform: scale(0.985); }
+@media (hover: hover) { .slot:hover { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--label-bg); } }
+.slotHead { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-xs); font: 600 15px/21px var(--font); }
+
+.table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.table th, .table td { padding: 10px 0 10px var(--space-sm); border-top: 1px solid var(--border); text-align: right; vertical-align: middle; font: 600 14px/20px var(--font); font-variant-numeric: tabular-nums; }
+.table thead th { border-top: 0; color: var(--text-faint); font: 500 13px/18px var(--font); }
+.table tr > :first-child { padding-left: 0; text-align: left; }
+.table tbody th { color: var(--text-muted); font-weight: 400; }
+.table tr > :last-child { width: 48px; color: var(--text-muted); font: 400 12.5px/17px var(--font); }
+.note { white-space: pre-line; }

@@ -1,0 +1,12 @@
+.settings { display: contents; }
+@media (min-width: 768px) { .settings { display: none; } }
+.profile { margin-top: var(--space-xl); }
+.facts { margin-block: var(--space-lg); }
+.adjust { display: flex; align-items: center; justify-content: center; gap: var(--space-sm); min-height: 48px; margin: var(--space-xs) 0 calc(-1 * var(--space-md)); border-radius: var(--radius-pill); font: 400 14px/20px var(--font); }
+.adjust:focus-visible { outline-color: var(--label-text); outline-offset: -4px; }
+@media (hover: hover) { .adjust:hover { text-decoration: underline; text-underline-offset: 3px; } }
+
+.top { display: flex; flex-direction: column; gap: var(--space-xxxl); }
+@media (min-width: 1100px) {
+  .top { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; gap: 48px; }
+}

@@ -1,0 +1,5 @@
+.profile { margin-top: var(--space-lg); }
+.clear { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); }
+.time { flex: none; }
+/* The summary card already shows the time next to the button. */
+@media (min-width: 1100px) { .time { display: none; } }

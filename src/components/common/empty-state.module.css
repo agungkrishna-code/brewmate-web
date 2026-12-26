@@ -1,0 +1,13 @@
+.empty { display: flex; flex-direction: column; align-items: center; gap: var(--space-sm); padding: var(--space-xxxl) var(--space-lg); border: 1px dashed var(--border-strong); border-radius: var(--radius-lg); text-align: center; }
+.empty > p { max-width: 38ch; }
+.empty > a, .empty > button { margin-top: var(--space-sm); }
+.icon { display: flex; flex: none; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--surface-sunken); color: var(--text-muted); }
+
+.compact { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md); border: 1px dashed var(--border-strong); border-radius: var(--radius-md); }
+.grow { flex: 1; min-width: 0; }
+.action { min-height: 44px; padding-inline: var(--space-xs); border-radius: var(--radius-xs); color: var(--accent); font: 600 15px/44px var(--font); white-space: nowrap; }
+@media (hover: hover) { .action:hover { text-decoration: underline; text-underline-offset: 3px; } }
+
+.loading { display: flex; align-items: center; justify-content: center; gap: var(--space-sm); padding-block: var(--space-xxl); }
+.error { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md); border: 1px solid var(--danger); border-radius: var(--radius-md); background: var(--danger-soft); color: var(--danger); }
+.banner { padding: var(--space-md); border: 1px solid var(--danger); border-radius: var(--radius-md); background: var(--danger-soft); }

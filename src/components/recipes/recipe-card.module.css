@@ -1,0 +1,20 @@
+.card { display: flex; flex-direction: column; gap: var(--space-xs); min-width: 0; padding: var(--space-lg); border-radius: var(--radius-lg); background: var(--label-bg); color: var(--label-text); transition: transform var(--press) ease-out, box-shadow var(--press) ease-out; }
+.card:active { transform: scale(0.985); }
+@media (hover: hover) { .card:hover { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--label-bg); } }
+
+.titleRow { display: flex; align-items: center; gap: var(--space-sm); }
+.titleRow > :first-child { flex: 1; }
+.bottom { display: flex; align-items: flex-end; gap: var(--space-lg); margin-top: auto; padding-top: var(--space-sm); }
+.facts { flex: 1; min-width: 0; }
+.profile { width: 46%; }
+
+.compact { gap: 0; }
+.compactTitle { margin-block: var(--space-md) var(--space-xs); }
+
+/* On a phone the pinned recipes scroll sideways to the screen edges. */
+.strip { display: flex; gap: var(--space-md); margin-inline: calc(var(--gutter) * -1); padding: 6px var(--gutter); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--gutter); scrollbar-width: none; }
+.strip > * { flex: none; width: 176px; scroll-snap-align: start; }
+@media (min-width: 768px) {
+  .strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-inline: 0; padding: 0; overflow: visible; }
+  .strip > * { width: auto; }
+}

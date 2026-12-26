@@ -1,0 +1,5 @@
+.card { display: flex; gap: var(--space-lg); min-width: 0; padding: var(--space-lg); border-radius: var(--radius-md); background: var(--surface); transition: background-color var(--press) ease-out, transform var(--press) ease-out; }
+.card:active { transform: scale(0.99); }
+@media (hover: hover) { .card:hover { background: var(--accent-soft); } }
+.card > :first-child { align-self: flex-start; }
+.body { flex: 1; min-width: 0; }

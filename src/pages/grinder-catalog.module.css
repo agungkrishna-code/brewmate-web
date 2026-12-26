@@ -1,0 +1,8 @@
+.brands { columns: 320px; column-gap: var(--space-md); }
+.brands > section { break-inside: avoid; padding-bottom: var(--space-xxl); }
+.brand { margin-bottom: var(--space-sm); }
+.entry { display: flex; align-items: center; gap: var(--space-md); width: 100%; min-height: var(--touch); padding-block: var(--space-md); }
+.entry:active { opacity: 0.72; }
+.entry > span { flex: 1; min-width: 0; }
+@media (hover: hover) { .entry:hover p, .entry:hover div:first-child { text-decoration: underline; text-underline-offset: 3px; } }
+.search { max-width: 520px; }

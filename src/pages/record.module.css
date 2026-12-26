@@ -1,0 +1,10 @@
+/* Pieces shared by the recipe, brew and guide article pages. */
+.title { margin-top: var(--space-lg); }
+.below { margin-top: var(--space-xs); }
+.profile { margin-top: var(--space-xl); }
+.facts { margin-top: var(--space-xl); }
+.titleRow { display: flex; gap: var(--space-md); margin-top: var(--space-lg); }
+.grow { flex: 1; min-width: 0; }
+.score { display: flex; flex: none; flex-direction: column; align-items: flex-end; }
+.notes { white-space: pre-line; }
+.buttons { display: flex; flex-wrap: wrap; gap: var(--space-sm); }

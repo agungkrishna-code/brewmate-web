@@ -1,0 +1,5 @@
+.screen { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--space-md); max-width: 460px; min-height: 100dvh; margin-inline: auto; padding: var(--space-xxl); }
+.screen button { margin-top: var(--space-md); }
+/* Opening usually takes a moment too short to announce. */
+.opening { display: flex; align-items: center; justify-content: center; min-height: 100dvh; color: var(--text-muted); animation: appear 200ms ease-out 600ms both; }
+@keyframes appear { from { opacity: 0; } }

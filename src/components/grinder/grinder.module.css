@@ -1,0 +1,18 @@
+.card { display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; padding: var(--space-lg); border-radius: var(--radius-md); background: var(--surface); transition: background-color var(--press) ease-out, transform var(--press) ease-out; }
+.card:active { transform: scale(0.99); }
+@media (hover: hover) { .card:hover { background: color-mix(in srgb, var(--accent-soft) 60%, var(--surface)); } }
+.head { display: flex; align-items: center; gap: var(--space-md); }
+.head > svg { color: var(--text-muted); }
+.grow { flex: 1; min-width: 0; }
+.ranges { margin-top: var(--space-xs); padding-top: var(--space-md); border-top: 1px solid var(--border); }
+.range { display: flex; gap: var(--space-md); }
+.range + .range { margin-top: var(--space-sm); }
+.range dt { flex: 1; }
+.range dd { text-align: right; }
+.last { display: flex; align-items: center; gap: var(--space-md); margin-top: auto; padding: var(--space-md); border-radius: var(--radius-sm); background: var(--surface-sunken); }
+.last > span { background: var(--surface); }
+
+.setting { display: flex; align-items: center; gap: var(--space-md); min-width: 0; padding: var(--space-md); border-radius: var(--radius-md); background: var(--surface); }
+.value { flex: none; min-width: 60px; padding: var(--space-sm) var(--space-xs); border-radius: var(--radius-sm); background: var(--accent-soft); text-align: center; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--space-md); margin-top: 2px; color: var(--text-faint); font: 400 12.5px/17px var(--font); font-variant-numeric: tabular-nums; }
+.meta > span { display: inline-flex; align-items: center; gap: 4px; min-width: 0; }

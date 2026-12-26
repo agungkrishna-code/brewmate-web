@@ -1,0 +1,6 @@
+.row { display: flex; align-items: center; gap: var(--space-lg); min-width: 0; padding: var(--space-lg); border-radius: var(--radius-md); background: var(--surface); transition: background-color var(--press) ease-out, transform var(--press) ease-out; }
+.row:active { transform: scale(0.99); }
+@media (hover: hover) { .row:hover { background: var(--accent-soft); } }
+.body { flex: 1; min-width: 0; }
+.trailing { display: flex; flex: none; align-items: center; gap: var(--space-sm); color: var(--text-muted); }
+.rating { display: flex; align-items: center; gap: 3px; }

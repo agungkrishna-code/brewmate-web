@@ -1,0 +1,15 @@
+.card { padding: var(--space-xl); border-radius: var(--radius-lg); background: var(--label-bg); color: var(--label-text); }
+.tile {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  padding-inline: var(--space-xs);
+  border-radius: var(--radius-sm);
+  background: var(--label-bg);
+  color: var(--label-text);
+}
+.large { min-width: 56px; min-height: 56px; }

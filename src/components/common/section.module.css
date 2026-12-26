@@ -1,0 +1,32 @@
+.header { display: flex; align-items: flex-end; gap: var(--space-md); margin-bottom: var(--space-md); }
+.titles { flex: 1; min-width: 0; }
+.subtitle { margin-top: 2px; }
+.action {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  min-height: 32px;
+  border-radius: var(--radius-xs);
+  color: var(--accent);
+  font: 500 14px/20px var(--font);
+}
+/* A bigger target than the text, without pushing the heading apart. */
+.action::after { position: absolute; inset: -8px -6px; content: ''; }
+@media (hover: hover) { .action:hover { text-decoration: underline; text-underline-offset: 3px; } }
+
+.data { display: flex; align-items: center; gap: var(--space-md); padding-block: 11px; }
+.data > dt { flex: 1; }
+.data > dd { max-width: 65%; text-align: right; }
+
+.badge { flex: none; max-width: 50%; padding: 3px var(--space-sm); border-radius: var(--radius-xs); background: var(--surface-sunken); color: var(--text-muted); font: 500 12px/17px var(--font); }
+
+/* Shared shapes for what stands under a section heading. */
+.stack { display: flex; flex-direction: column; gap: var(--space-md); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: var(--space-sm); }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: var(--space-md); }
+.card { padding: var(--space-md) var(--space-lg); border-radius: var(--radius-md); background: var(--surface); }
+.rows { padding-block: 0; }
+.rows > * + * { border-top: 1px solid var(--border); }
+@media (min-width: 768px) { .grid { gap: var(--space-md); } }

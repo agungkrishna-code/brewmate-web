@@ -1,0 +1,82 @@
+.page {
+  --page-top: max(var(--space-lg), env(safe-area-inset-top));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xxxl);
+  width: 100%;
+  max-width: calc(var(--page-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding: var(--page-top) var(--gutter) calc(var(--space-xxl) + env(safe-area-inset-bottom));
+}
+.wide { --page-width: 1180px; }
+.form { --page-width: 720px; }
+.read { --page-width: 680px; }
+
+/* Leaves room for the bar that is fixed under the page. */
+.page:has(.bar) { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+
+.header { display: flex; flex-direction: column; gap: var(--space-lg); margin-bottom: calc(-1 * var(--space-md)); }
+.nav { display: flex; align-items: center; gap: var(--space-sm); }
+.titleRow { display: flex; align-items: flex-start; gap: var(--space-md); }
+.titles { flex: 1; min-width: 0; }
+.subtitle { margin-top: var(--space-xs); }
+.actions { display: flex; flex: none; align-items: center; gap: var(--space-sm); margin-left: auto; }
+.nav .actions { min-height: var(--touch); }
+
+.labelHeader {
+  margin: calc(-1 * var(--page-top)) calc(-1 * var(--gutter)) 0;
+  padding: max(var(--space-md), env(safe-area-inset-top)) var(--gutter) var(--space-xxl);
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+  background: var(--label-bg);
+  color: var(--label-text);
+}
+
+.bar {
+  position: fixed;
+  z-index: 5;
+  right: 0;
+  bottom: var(--tab-bar-height);
+  left: var(--nav-width);
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-md) var(--gutter);
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+}
+:root:not([data-tabs]) .bar { padding-bottom: max(var(--space-md), env(safe-area-inset-bottom)); }
+.bar > :last-child { flex: 1; }
+
+.split { display: flex; flex-direction: column; gap: var(--space-xxxl); }
+.main, .aside { display: flex; flex-direction: column; gap: var(--space-xxxl); min-width: 0; }
+/* The summary is what a phone shows first, wherever it stands in the reading order. */
+.asideEnd { order: -1; }
+
+@media (min-width: 768px) {
+  .page { --page-top: var(--space-xxl); padding-bottom: var(--space-xxxl); }
+  .labelHeader { margin: 0; padding: var(--space-lg) var(--space-xxl) var(--space-xxl); border-radius: var(--radius-lg); }
+}
+
+@media (min-width: 1100px) {
+  .page { --page-top: 40px; }
+  .page:has(.bar) { padding-bottom: var(--space-xxxl); }
+  .page:has(.header) .split { margin-top: 0; }
+
+  .bar { position: sticky; right: auto; bottom: 0; left: auto; z-index: 5; padding: var(--space-lg) 0 var(--space-lg); }
+
+  .split { display: grid; align-items: start; gap: 48px; }
+  .asideFirst { grid-template-columns: minmax(360px, 5fr) minmax(0, 7fr); }
+  .asideLast { grid-template-columns: minmax(0, 1fr) 400px; }
+  .asideEnd { order: 0; }
+  .aside { gap: var(--space-lg); }
+  .aside .bar { position: static; padding: 0; border: 0; background: none; }
+}
+@media (min-width: 1100px) and (min-height: 760px) {
+  .aside { position: sticky; top: 40px; }
+}
+
+@media (min-width: 768px) {
+  .inSideNav { position: relative; }
+  .inSideNav .nav { position: absolute; top: 0; right: 0; }
+  .inSideNav .nav > button { display: none; }
+}

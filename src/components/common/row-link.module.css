@@ -1,0 +1,6 @@
+.row { display: flex; align-items: center; gap: var(--space-md); width: 100%; padding: var(--space-lg); border-radius: var(--radius-md); background: var(--surface); transition: background-color var(--press) ease-out, transform var(--press) ease-out; }
+.quiet { background: var(--surface-sunken); }
+.row:active { transform: scale(0.99); }
+.text { flex: 1; min-width: 0; }
+.row > svg:last-child { color: var(--text-muted); }
+@media (hover: hover) { .row:hover { background: var(--accent-soft); } }

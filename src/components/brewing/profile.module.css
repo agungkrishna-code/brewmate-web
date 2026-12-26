@@ -1,0 +1,18 @@
+.profile { display: flex; align-items: flex-end; }
+.block { position: relative; flex-basis: 0; min-width: 2px; min-height: 3px; border-radius: 3px; background: var(--label-profile); }
+.block[data-kind='drawdown'] { opacity: 0.45; }
+
+.live { position: relative; flex-basis: 0; min-width: 2px; min-height: 3px; border-radius: 3px; overflow: hidden; transition: height var(--change) var(--ease), flex-grow var(--change) var(--ease); }
+.live::before { content: ''; position: absolute; inset: 0; background: var(--label-profile); opacity: 0.38; }
+/* Easing linearly between two clock readings hides the steps without running ahead of the clock. */
+.fill { position: absolute; inset: 0; background: var(--label-profile); transform-origin: left; transition: transform 200ms linear; }
+.timed { background: var(--label-text); }
+.live[data-kind='drawdown'] .fill:not(.timed) { opacity: 0.12; }
+
+.axis { display: flex; justify-content: space-between; margin-top: var(--space-sm); }
+
+.facts { display: flex; }
+.fact { display: flex; flex: 1; flex-direction: column-reverse; min-width: 0; }
+.fact + .fact { padding-left: var(--space-md); border-left: 1px solid var(--label-line); }
+.fact:not(:last-child) { padding-right: var(--space-sm); }
+.value { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 3px; }

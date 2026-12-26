@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dev-dist/
+*.tsbuildinfo
+
+# Cloudflare
+.cloudflare/
+.wrangler/
+.dev.vars*
+
+# local files
+.env*.local
+*.log
+.DS_Store
+/.idea
+.claude/settings.local.json

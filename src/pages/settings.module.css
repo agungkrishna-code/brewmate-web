@@ -1,0 +1,3 @@
+.buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-sm); margin-block: var(--space-lg) var(--space-md); }
+.about { display: flex; align-items: center; justify-content: space-between; }
+.links { display: flex; flex-direction: column; gap: var(--space-sm); }

@@ -1,0 +1,3 @@
+.strip { display: flex; gap: var(--space-lg); }
+.cell { display: flex; flex: 1; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; min-width: 0; }
+.cell + .cell { padding-left: var(--space-lg); border-left: 1px solid var(--border-strong); }

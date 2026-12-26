@@ -1,0 +1,11 @@
+.stars { display: flex; }
+.star { display: flex; align-items: center; justify-content: center; width: 40px; height: 44px; border-radius: var(--radius-xs); color: var(--text-faint); }
+.star[aria-pressed='true'] { color: var(--accent); }
+@media (hover: hover) { .star:hover { color: var(--accent); } }
+@media (max-width: 380px) { .star { width: 34px; } }
+
+.bar { display: flex; align-items: center; gap: var(--space-md); }
+.barLabel { flex: none; width: 96px; }
+.track { flex: 1; height: 10px; border-radius: var(--radius-xs); background: var(--surface-sunken); overflow: hidden; }
+.fill { height: 100%; border-radius: var(--radius-xs); }
+.barValue { flex: none; width: 20px; text-align: right; }
