@@ -7,7 +7,6 @@ dev-dist/
 *.tsbuildinfo
 
 # Cloudflare
-.cloudflare/
 .wrangler/
 .dev.vars*
 

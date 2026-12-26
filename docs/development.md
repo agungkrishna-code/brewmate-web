@@ -46,9 +46,8 @@ npm run build
 npm run preview
 ```
 
-The build goes to `.cloudflare/output/v1/workers/default/assets`. The service worker
-exists only there, not on the dev server. To test offline use, open the preview once,
-stop it, and reload the page.
+The build goes to `dist/`. The service worker exists only there, not on the dev server.
+To test offline use, open the preview once, stop it, and reload the page.
 
 Another static host works too. Upload that folder, send unknown addresses to
 `index.html` with status 200, and serve it over HTTPS. `_headers` is Cloudflare's
@@ -56,15 +55,17 @@ format; elsewhere, set those headers in the host's own way.
 
 ## Deploying to Cloudflare
 
-`cloudflare.config.ts` describes the site: static files only, with unknown addresses
-answered by `index.html`. The name in it, `brewmate-web`, becomes part of the
-`workers.dev` address.
+The site runs on Cloudflare Pages at <https://brewmate-app.pages.dev>. It is static files
+only. Pages answers unknown addresses with `index.html` as long as the build has no
+`404.html`, so do not add one. The project name, `brewmate-app`, is in the `deploy`
+script in `package.json` and is part of the address.
 
 ```bash
-npx cf auth login
-npx cf deploy --dry-run   # builds and checks, uploads nothing
-npm run deploy
+npx wrangler login
+npm run deploy   # builds, then uploads dist/ as the live version
 ```
+
+Pushing to GitHub does not update the site.
 
 A visitor who has the site open is offered the new version once it has downloaded.
 

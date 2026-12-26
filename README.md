@@ -9,6 +9,8 @@ grinder. It works out your water, times every pour and remembers how the cup tas
 Everything stays in that browser: there is no account and no server, and after the
 first visit it works offline.
 
+**Open it at [brewmate-app.pages.dev](https://brewmate-app.pages.dev).**
+
 This is the web version of the [Brewmate Android app](https://github.com/agungkrishna-code/brewmate).
 Backups move between the two.
 

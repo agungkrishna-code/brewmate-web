@@ -18,9 +18,8 @@ npm run lint
 npm test                             # all logic tests (node:test through tsx)
 npx tsx --test --test-name-pattern="timeline" tests/logic.test.ts   # a single test
 python scripts/verify-schema.py      # schema, queries and cascades against real SQLite
-npm run build                        # into .cloudflare/output/v1/workers/default/assets
+npm run build                        # into dist/
 npm run preview                      # the build, with the service worker
-npx cf deploy --dry-run              # checks the Cloudflare config, uploads nothing
 ```
 
 Never run `npm run deploy` unless the user asks for it.

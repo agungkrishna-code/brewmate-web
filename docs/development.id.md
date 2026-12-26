@@ -46,9 +46,9 @@ npm run build
 npm run preview
 ```
 
-Hasilnya ada di `.cloudflare/output/v1/workers/default/assets`. Service worker hanya
-ada di sana, tidak di server pengembangan. Untuk mencoba mode offline, buka preview
-sekali, matikan, lalu muat ulang halamannya.
+Hasilnya ada di `dist/`. Service worker hanya ada di sana, tidak di server
+pengembangan. Untuk mencoba mode offline, buka preview sekali, matikan, lalu muat ulang
+halamannya.
 
 Hosting statis lain juga bisa. Unggah folder itu, arahkan alamat yang tidak dikenal ke
 `index.html` dengan status 200, dan pakai HTTPS. `_headers` adalah format Cloudflare;
@@ -56,15 +56,17 @@ di tempat lain, atur header itu dengan cara hosting tersebut.
 
 ## Memasang di Cloudflare
 
-`cloudflare.config.ts` menjelaskan situsnya: hanya berkas statis, dan alamat yang tidak
-dikenal dijawab dengan `index.html`. Nama di dalamnya, `brewmate-web`, menjadi bagian
-dari alamat `workers.dev`.
+Situsnya berjalan di Cloudflare Pages, di <https://brewmate-app.pages.dev>, dan hanya
+berisi berkas statis. Pages menjawab alamat yang tidak dikenal dengan `index.html`
+selama build tidak punya `404.html`, jadi jangan menambahkannya. Nama project-nya,
+`brewmate-app`, ada di skrip `deploy` dalam `package.json` dan menjadi bagian dari alamat.
 
 ```bash
-npx cf auth login
-npx cf deploy --dry-run   # membangun dan memeriksa, tanpa mengunggah
-npm run deploy
+npx wrangler login
+npm run deploy   # membangun, lalu mengunggah dist/ sebagai versi live
 ```
+
+Push ke GitHub tidak memperbarui situsnya.
 
 Pengunjung yang sedang membuka situsnya ditawari versi baru setelah selesai diunduh.
 

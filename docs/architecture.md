@@ -25,7 +25,7 @@ it, see [development.md](development.md). Back to the [README](../README.md).
 - CSS Modules and CSS variables, with no UI framework
 - `lucide-react` for icons, wrapped once in `Icon`
 - `vite-plugin-pwa` for the offline copy and installing
-- Cloudflare Workers static assets for hosting, with no Worker code
+- Cloudflare Pages for hosting: static files only, with no Functions
 
 The logic comes from the [Android app](https://github.com/agungkrishna-code/brewmate):
 `services/`, `utils/`, `types/`, `i18n/`, most of `constants/`, and the schema and
@@ -58,7 +58,6 @@ src/
   styles/                    global CSS, theme variables
   types/  utils/
 public/                      fonts, icons, response headers
-cloudflare.config.ts         hosting
 tests/logic.test.ts          water maths, timeline, validation, contrast, guide
                              integrity, i18n parity
 tests/library.test.ts        starter recipes, plan edits, stage cues, grinder

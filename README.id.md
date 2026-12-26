@@ -9,6 +9,8 @@ grinder apa pun. Aplikasi ini menghitung air, memandu waktu tiap tuangan, dan
 menyimpan catatan rasanya. Semua data tetap di browser itu: tanpa akun, tanpa server,
 dan setelah kunjungan pertama bisa dipakai offline.
 
+**Buka di [brewmate-app.pages.dev](https://brewmate-app.pages.dev).**
+
 Ini versi web dari [aplikasi Android Brewmate](https://github.com/agungkrishna-code/brewmate).
 Cadangan bisa dipindahkan di antara keduanya.
 

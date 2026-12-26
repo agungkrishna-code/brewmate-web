@@ -1,6 +1,5 @@
 import { fileURLToPath } from 'node:url';
 
-import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
@@ -8,8 +7,6 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
   plugins: [
     react(),
-    // Reads cloudflare.config.ts, so `cf deploy` can upload the build.
-    cloudflare(),
     VitePWA({
       // The new version takes over on the next visit, never in the middle of a brew.
       registerType: 'prompt',
